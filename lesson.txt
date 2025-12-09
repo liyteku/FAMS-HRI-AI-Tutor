@@ -1,0 +1,13 @@
+00:00:00 $ Classical mechanics describes the motion of macroscopic objects.
+00:00:05 $ Put simply, it deals with the relationship between forces and motion.
+00:00:10 $ Sir Isaac Newton laid the foundation with his three laws of motion.
+00:00:16 $ The First Law, the Law of Inertia, states that objects at rest stay at rest.
+00:00:23 $ The Second Law provides the famous equation: F equals m a.
+00:00:29 $ Force is equal to mass times acceleration.
+00:00:34 $ The Third Law states: For every action, there is an equal and opposite reaction.
+00:00:41 $ Beyond forces, we study Kinematics to describe velocity and acceleration.
+00:00:48 $ A key formula is: Velocity equals initial velocity plus acceleration times time.
+00:00:55 $ We also analyze Work, defined as the product of Force and Displacement.
+00:01:00 $ This leads us to the Principle of Conservation of Energy.
+00:01:06 $ Energy cannot be created or destroyed, only transformed.
+00:01:12 $ These principles govern everything from falling apples to orbiting planets.
